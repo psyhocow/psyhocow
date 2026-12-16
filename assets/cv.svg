@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="68" viewBox="0 0 118 34" role="img" aria-label="View CV">
+<title>View CV</title>
+<rect x=".5" y=".5" width="117" height="33" fill="#201f46" stroke="#565384" rx="6"/>
+<g shape-rendering="crispEdges"><g transform="translate(12 8)"><path fill="#63ccc7" d="M0 0h10v2h2v2h2v14H0z"/><path fill="#b1fff4" d="M0 0h9v5h4v11H0Z"/><path fill="#2d456d" d="M3 7h8v1H3zm0 3h8v1H3zm0 3h5v1H3z"/></g>
+<path transform="translate(94 12)" d="M1 0h9v9H8V3H7v2H5v2H3v2H1v2h-2V8h2V6h2V4h2V2H1Z" fill="#7bebe3"/></g>
+<text x="34" y="22" font-size="14" font-weight="600" font-family="Arial,Helvetica,sans-serif" fill="#fffaf2">View CV</text>
+</svg>
