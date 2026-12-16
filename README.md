@@ -2,9 +2,7 @@
   <img src="./assets/astana.svg" width="100%" alt="Yegor Shevnin · Astana, Kazakhstan. A pixel cow codes by the water at sunset.">
 </p>
 
-<p>I study <strong>cybersecurity at Astana IT University</strong></p>
-
-<p>My team, <strong>Watchdogs</strong>, earned an honorable mention at ICPC Kazakhstan 2026.</p>
+<p>Study <strong>cybersecurity at Astana IT University</strong></p>
 
 <p>
   <a href="https://cv.shevn.in/"><img src="./assets/cv.svg" width="118" alt="View my CV"></a>
