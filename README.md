@@ -2,7 +2,7 @@
   <img src="./assets/astana.svg" width="100%" alt="Yegor Shevnin · Astana, Kazakhstan. A pixel cow codes by the water at sunset.">
 </p>
 
-<p>I study <strong>cybersecurity at Astana IT University</strong>. I’m learning to investigate network traffic with Wireshark, and I run my own Linux server at home.</p>
+<p>I study <strong>cybersecurity at Astana IT University</strong></p>
 
 <p>My team, <strong>Watchdogs</strong>, earned an honorable mention at ICPC Kazakhstan 2026.</p>
 
