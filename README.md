@@ -15,7 +15,7 @@
 <h3>Selected projects</h3>
 
 <p>
-  <a href="https://map.shevn.in/"><img align="left" src="./assets/tamga.svg" width="158" alt="An ibex on the steppe"></a>
+  <a href="https://map.shevn.in/"><img align="left" src="./assets/tamga.svg" width="120" alt="An ibex on the steppe"></a>
   <strong><a href="https://github.com/psyhocow/tamga-atlas">TAMĞA</a></strong> &nbsp; <code>JavaScript</code><br>
   For a history seminar, my classmates and I mapped 12 rock art sites across Central Asia.<br>
   <a href="https://map.shevn.in/">Explore the atlas ↗</a>
@@ -24,7 +24,7 @@
 <br clear="left">
 
 <p>
-  <a href="https://github.com/psyhocow/mental-math-trainer/releases/latest"><img align="left" src="./assets/abacus.svg" width="158" alt="Colorful wooden abacus"></a>
+  <a href="https://github.com/psyhocow/mental-math-trainer/releases/latest"><img align="left" src="./assets/abacus.svg" width="120" alt="Colorful wooden abacus"></a>
   <strong><a href="https://github.com/psyhocow/mental-math-trainer">Mental Math Trainer</a></strong> &nbsp; <code>Python</code> <code>Tkinter</code><br>
   Math drills in English, Kazakh and Russian that adapt to your speed and accuracy.<br>
   <a href="https://github.com/psyhocow/mental-math-trainer/releases/latest">Download the app ↗</a>
